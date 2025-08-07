@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Register&amp;loginPage</string>
+    <string name="login_page">LOGIN</string>
+    <string name="REGISTER">Sign Up</string>
+    <string name="REG">SIGN UP</string>
+    <string name="username">  Username</string>
+    <string name="password">  Password</string>
+    <string name="login">Login</string>
+    <string name="age">Age</string>
+    <string name="name">Name</string>
+    <string name="mobile">Phone No</string>
+    <string name="email">E-mail</string>
+    <string name="user">User ID</string>
+    <string name="after">Welcome to our app</string>
+    <string name="logout">Logout</string>
+</resources>

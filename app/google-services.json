@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "1024652479537",
+    "firebase_url": "https://registerpage-17b1b-default-rtdb.firebaseio.com",
+    "project_id": "registerpage-17b1b",
+    "storage_bucket": "registerpage-17b1b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1024652479537:android:5848fbc141f20873789910",
+        "android_client_info": {
+          "package_name": "com.example.intenpassing"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAYbedrLHullvCUErWFYhOxtabRtkjcCA4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1024652479537:android:f4a101516fe91f26789910",
+        "android_client_info": {
+          "package_name": "com.example.registerloginpage"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAYbedrLHullvCUErWFYhOxtabRtkjcCA4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
